@@ -1,0 +1,27 @@
+.list{
+  text-align: center;
+
+}
+.todo-box {
+  text-align: center;
+  border: 1px solid black;
+  padding: 10px;
+  margin-top:20px;
+  border-radius: 8px;
+  width: 300px;
+  
+}
+.search {
+  margin-left: 250px;
+  padding: 10px;
+  border-radius:  8px;
+}
+.btn{
+  margin-left: 10px;
+  border: 1px solid black;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+
+
