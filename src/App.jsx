@@ -36,6 +36,7 @@ function App() {
 
 	return (
 		<>
+		<h1 className='list'> to-do list</h1>
 			<Box style={{
 				backgroundColor: color,
 				height: "10vh"
@@ -52,7 +53,7 @@ function App() {
 			</Box>
 			<Box> <hr /></Box>
 			<Box>
-				<h1 className='list'> to-do list</h1>
+				
 				{
 					todos.map((todo, index) => (
 
